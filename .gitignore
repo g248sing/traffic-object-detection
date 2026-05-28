@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Data/model artifacts
+*.pt
+*.onnx
+*.engine
+*.weights
+*.ckpt
+data/images/*
+data/outputs/*
+data/labels/*
+!data/images/.gitkeep
+!data/outputs/.gitkeep
+!data/labels/.gitkeep
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
